@@ -300,7 +300,13 @@ overflow:hidden;
 .formats-list {
     display: flex;
     gap: 20px;
-    flex-wrap: wrap;
+    flex-grow: 1;
+}
+
+.formats-container {
+    display: flex;
+    gap: 32px;
+    align-items: center;
 }
 
 .format-item {
@@ -319,6 +325,7 @@ overflow:hidden;
    background-color:transparent;
    border: 1px solid var(--color-primary-dark);
    cursor: pointer;
+   flex-shrink: 0;
 }
 
 .carousel-button:hover {
@@ -348,10 +355,15 @@ overflow:hidden;
 }
 
 /*contact-section*/
+.contacts-section{
+    padding-bottom: 96px;
+}
+
 .contacts-container{
     display: flex;
     gap: 32px;
 }
+
 .contacts-title {
     text-align: center;
     margin-bottom: 16px;
@@ -359,6 +371,12 @@ overflow:hidden;
 
 .contacts-form-disription{
     text-align: center;
+}
+
+.contact-map{
+    flex-shrink: 0;
+    border: none;
+    border-radius: 16px;
 }
 
 .contacts-button {
@@ -386,19 +404,29 @@ overflow:hidden;
 
 .footer-container {
     display: flex;
-    gap: 166px;
 }
 
 .footer-nav{
+    flex-basis: 50%;
     margin-top: 32px;
     display: flex;
-    flex-grow: 1;
     gap: 166px;
+}
+
+.footer-logo{
+    flex-grow: 1;
+}
+
+.footers-address{
+    flex-basis: 50%;
+}
+
+.footer-link {
+    flex-grow: 1;
 }
 
 .footer-address {
     margin-top: 32px;
-
     display: flex;
     flex-grow: 1;
     gap: 166px;
@@ -406,7 +434,7 @@ overflow:hidden;
 
 .footer-cocial-link {
     display: flex;
-    gap: 22px;
+    flex-grow: 1;
 }
 
 .address-link {
@@ -431,4 +459,8 @@ overflow:hidden;
 .address-copyright{
     color:#A18268;
     font-size: 14px;
+}
+
+.footer-copyright {
+    flex-grow: 1;
 }

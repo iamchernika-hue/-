@@ -118,6 +118,7 @@
       <section class="section" id="formats-section">
         <div class="container">
           <h2 class="formats-title sections-title">Формати</h2>
+          <div class="formats-container">
           <button class="carousel-button" type="button">
             <svg width="16" height="16">
                       <use href="./images/icons.svg#icon-Arrow"></use>
@@ -166,10 +167,12 @@
                       <use href="./images/icons.svg#icon-Arrow"></use>
                     </svg>
           </button>
+          </div>
         </div>
       </section>
-      <section class="section contacts-section" id="contacts-section">
-        <div class="container contacts-container">
+      <section class="contacts-section section" id="contacts-section">
+        <div class="container">
+          <div class="contacts-container">
           <div class="contacts-form">
             <h2 class="contacts-title sections-title">
               Приєднуйся до мережі пекарень
@@ -185,9 +188,8 @@
               <p>політикою конфіденційності</p>
             </div>
           </div>
-
-          <div class="contacts-map">
             <iframe
+            class="contact-map"
               src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2540.163630435275!2d30.48869837701277!3d50.45667757159344!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x40d4ce637c006b2d%3A0xaf86385f19996ff0!2z0LLRg9C70LjRhtGPINCh0ZbRh9C-0LLQuNGFINCh0YLRgNGW0LvRjNGG0ZbQsiwgNTQsINCa0LjRl9CyLCDQo9C60YDQsNGX0L3QsCwgMDIwMDA!5e0!3m2!1suk!2spl!4v1793106865153!5m2!1suk!2spl"
               width="603"
               height="595"
@@ -203,13 +205,10 @@
       <div class="container">
         <div class="footer-container">
           <nav class="footer-nav">
-            <div class="footer-logo">
-              <a href="./">
+              <a class="footer-logo" href="./">
                 <img src="./images/logo.svg" alt="логотип сучасної пекарні" />
               </a>
-            </div>
-            <div class="footer-link">
-              <ul>
+              <ul class="footer-link">
                 <li>
                   <a class="link" href="#traditions-section">Наші традиції</a>
                 </li>
@@ -217,12 +216,10 @@
                 <li><a class="link" href="#formats-section">Формати</a></li>
                 <li><a class="link" href="#contacts-section">Контакти</a></li>
               </ul>
-            </div>
           </nav>
-
-          <address>
+          <address class="footers-address">
             <div class="footer-address">
-              <ul >
+              <ul  >
                 <li>
                   <a class="address-link" href="tel:+380960000007"
                     >+ 38 (096) 000 00 07</a
@@ -261,8 +258,7 @@
               </ul>
               <div class="footer-copyright">
                 <a class="address-link" href="#" target="_blank"
-                  >Політика конфіденційності</a
-                >
+                  >Політика конфіденційності</a>
                 <p class="address-copyright">&copy; 2022 Дані захищені</p>
               </div>
             </div>

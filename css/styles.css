@@ -59,6 +59,10 @@ h1, h2, h3, h4, h5, h6, p{
     margin-top: 0;
 }
 
+a {
+    display: inline-block;
+}
+
 address {
     font-style: normal;
 }
@@ -249,7 +253,8 @@ overflow:hidden;
 /*chefs-section*/
  .chefs-list {
     display: flex;
-    gap: 30px;
+    gap: 40px 30px;
+    flex-wrap: wrap;
  }
  
 .chef{
@@ -284,6 +289,14 @@ overflow:hidden;
     margin-bottom: 16px;
     font-size: 40px;
     font-weight: 600;
+}
+
+.chef-text p:not(:last-child) {
+   margin-bottom: 24px;
+}
+
+.chef-text p:last-child {
+    margin-bottom: 0px;
 }
 
 .chef-photo{
@@ -344,12 +357,13 @@ overflow:hidden;
 
 .format-title {
     margin-top: 200px;
-    margin-bottom: 1px;
+    margin-bottom: 16px;
     font-size: 24px;
     font-weight: 600;
 }
 
-.format-text {
+.format-text p {
+    margin: 0;
     font-size: 14px;
     font-weight: 300;
 }
@@ -393,6 +407,10 @@ overflow:hidden;
 }
 
 /* footer*/
+footer {
+    padding: 32px 0;
+}
+
 .footer-section{
     background-image: url(/images/footer.png);
     background-color: var(--color-primary-dark);
@@ -404,13 +422,13 @@ overflow:hidden;
 
 .footer-container {
     display: flex;
+    gap: 20px;
 }
 
 .footer-nav{
     flex-basis: 50%;
-    margin-top: 32px;
     display: flex;
-    gap: 166px;
+    gap: 20px;
 }
 
 .footer-logo{
@@ -418,23 +436,37 @@ overflow:hidden;
 }
 
 .footers-address{
+    display: flex;
     flex-basis: 50%;
+    gap: 20px;
 }
 
 .footer-link {
     flex-grow: 1;
 }
 
+.footer-link li{
+    margin-top: 16px;
+}
+
+.footer-link li:first-child {
+    margin-top: 0px;
+}
+
 .footer-address {
-    margin-top: 32px;
-    display: flex;
     flex-grow: 1;
-    gap: 166px;
+}
+
+.footer-address li{
+    margin-top: 16px;
+}
+
+.footer-address li:first-child {
+    margin-top: 0px;
 }
 
 .footer-cocial-link {
     display: flex;
-    flex-grow: 1;
 }
 
 .address-link {
@@ -450,6 +482,8 @@ overflow:hidden;
 
 .address-icon{
     fill: var(--color-primary-white);
+    margin-top: 16px;
+    
 }
 
 .address-icon:hover {

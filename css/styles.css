@@ -482,8 +482,6 @@ footer {
 
 .address-icon{
     fill: var(--color-primary-white);
-    margin-top: 16px;
-    
 }
 
 .address-icon:hover {
@@ -493,8 +491,14 @@ footer {
 .address-copyright{
     color:#A18268;
     font-size: 14px;
+    margin-top: 16px;
 }
 
 .footer-copyright {
     flex-grow: 1;
+}
+
+.facebook-icon{
+    margin-top: 16px;
+    margin-right: 22px;
 }

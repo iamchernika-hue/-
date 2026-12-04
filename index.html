@@ -25,14 +25,16 @@
               <li><a class="link" href="#contacts-section">Контакти</a></li>
             </ul>
           </nav>
-          <button class="button" type="button">Замовити дзвінок</button>
+          <button class="button modal-btn-open" type="button">Замовити дзвінок</button>
         </div>
       </div>
     </header>
     <main>
       <section class="hero-section">
         <div class="container">
-          <h1 class="hero-title"><span class="accent">Сучасна</span>пекарня</h1>
+          <h1 class="hero-title">
+            <span class="accent">Сучасна </span>пекарня
+          </h1>
         </div>
       </section>
       <section class="advantages-section" id="advantages-section">
@@ -77,7 +79,8 @@
       <section class="section" id="chefs-section">
         <div class="container">
           <h2 class="chefs-title sections-title centered">
-            Наші найкращі <br> <span class="accent">шеф-кухарі</span>
+            Наші найкращі <br />
+            <span class="accent">шеф-кухарі</span>
           </h2>
           <ul class="chefs-list">
             <li class="chef-item">
@@ -92,12 +95,12 @@
                 <div class="chef-content">
                   <h3 class="chef-title">Настя</h3>
                   <div class="chef-text">
-                    <p >Привіт, я Настя!</p>
-                    <p >
+                    <p>Привіт, я Настя!</p>
+                    <p>
                       Вже 10 років, я втілюю <br />
                       у життя цікаві та смачні ідеї.
                     </p>
-                    <p >
+                    <p>
                       Я випічу для вас <br />
                       найсмачніщі вироби!
                     </p>
@@ -117,15 +120,13 @@
                 <div class="chef-content">
                   <h3 class="chef-title">Влад</h3>
                   <div class="chef-text">
-                  <p >Привіт, я Влад!</p>
-                  <p >
-                    Мій кодитерський стаж вже 18 років. SHOP BEKERY - це наша
-                    любов, з якою ми ділимось кожен раз з Вами через нашу
-                    випічку!
-                  </p>
-                  <p >
-                    Я зроблю для вас унікальну начинку на будь який смак!
-                  </p>
+                    <p>Привіт, я Влад!</p>
+                    <p>
+                      Мій кодитерський стаж вже 18 років. SHOP BEKERY - це наша
+                      любов, з якою ми ділимось кожен раз з Вами через нашу
+                      випічку!
+                    </p>
+                    <p>Я зроблю для вас унікальну начинку на будь який смак!</p>
                   </div>
                 </div>
               </article>
@@ -261,7 +262,11 @@
             <div class="footer-cocial-link">
               <li>
                 <a href="#">
-                  <svg class="address-icon facebook-icon" width="32" height="32">
+                  <svg
+                    class="address-icon facebook-icon"
+                    width="32"
+                    height="32"
+                  >
                     <use href="./images/icons.svg#icon-facebook"></use>
                   </svg>
                 </a>
@@ -284,5 +289,12 @@
         </address>
       </div>
     </footer>
+    <div class="backdrop">
+      <div class="modal">
+        <button type="button" class="modal-btn-close">Close</button>
+      </div>
+    </div>
+
+    <script src="./css/js/modal.js"></script>
   </body>
 </html>

@@ -146,11 +146,14 @@ overflow:hidden;
 
 /*hero-section*/
  .hero-section {
-   padding: 272px 0 ;
-   background-image:url(/images/hero-section-background.jpg) ;
-   background-repeat: no-repeat;
-   background-position: center top;
-   background-size: cover;
+  padding: 272px 0;
+  background-image: linear-gradient(102.76deg,
+      rgba(18, 18, 17, 0.78) 2.03%,
+      rgba(18, 18, 17, 0.6) 58.46%,
+      rgba(18, 18, 17, 0) 90.36%),url('../images/hero-section-background.jpg');
+  background-repeat: no-repeat;
+  background-position: center top;
+  background-size: cover;
  }
 
  .hero-title {
@@ -412,6 +415,7 @@ overflow:hidden;
 
 /* footer*/
 footer {
+    position: relative;
     padding: 32px 0;
 }
 
@@ -507,19 +511,58 @@ footer {
     margin-right: 22px;
 }
 
+footer::before, 
+footer::after{
+    position: absolute;
+    bottom: 0;
+    content: '';
+    background-repeat: no-repeat;
+}
+
 footer::before{
     width: 180px;
     height: 120px;
-    bgr
-    position: absolute;
+    left: 0;
     background-image: url(/images/decore-footer-bread-large.png);
-    content: '';
 }
 
 footer::after{
-    width: 180px;
-    height: 120px;
-    position: absolute;
+    width: 380px;
+    height: 190px;
+    right: 0;
     background-image: url(/images/decore-footer-bread-small.png);
-    content: '';
+}
+
+/* Modal */
+
+.backdrop {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+.modal{
+    position: relative;
+    width: 880px;
+    height: 880px;
+    background-color: var(--color-primary-white);
+    border-radius: 32px;
+}
+
+.backdrop.is-hidden {
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+}
+
+.modal-btn-close {
+    position:absolute;
+    top: 40px;
+    right: 40px;
 }

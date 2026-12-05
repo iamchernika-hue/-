@@ -565,3 +565,28 @@ footer::after{
     top: 40px;
     right: 40px;
 }
+
+.modal-button {
+    position: absolute;
+    bottom: 247px;
+    left: 321px;
+}
+
+.modal-title{
+    text-align: center;
+    margin-top: 128px;
+    margin-bottom: 8px;
+}
+
+.modal-form-description{
+    text-align: center;
+    margin-bottom: 72px;
+    color:var(--color-brand-dark);
+}
+
+.modal-privacy{
+    position: absolute;
+    text-align: center;
+    bottom: 124px;
+    left: 258px;
+}

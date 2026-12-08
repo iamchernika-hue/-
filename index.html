@@ -17,9 +17,7 @@
               <img src="./images/logo.svg" alt="логотип сучасної пекарні" />
             </a>
             <ul class="header-list">
-              <li>
-                <a class="link" href="#traditions-section">Наші традиції</a>
-              </li>
+              <li><a class="link" href="#traditions-section">Наші традиції</a></li>
               <li><a class="link" href="#chefs-section">Шеф-кухарі</a></li>
               <li><a class="link" href="#formats-section">Формати</a></li>
               <li><a class="link" href="#contacts-section">Контакти</a></li>
@@ -147,7 +145,7 @@
             </button>
             <ul class="formats-list">
               <li class="format-item">
-                <article class="format">
+                <article class="format Walrus">
                   <h3 class="format-title" lang="en">Walrus</h3>
                   <div class="format-text">
                     <p>Площа: до 120 м2</p>
@@ -159,7 +157,7 @@
                 </article>
               </li>
               <li class="format-item">
-                <article class="format">
+                <article class="format Horseshoe">
                   <h3 class="format-title" lang="en">Horseshoe</h3>
                   <div class="format-text">
                     <p>Площа: до 25 м2</p>
@@ -171,7 +169,7 @@
                 </article>
               </li>
               <li class="format-item">
-                <article class="format">
+                <article class="format Handlebar">
                   <h3 class="format-title" lang="en">Handlebar</h3>
                   <div class="format-text">
                     <p>Площа: до 15 м2</p>
@@ -183,7 +181,7 @@
                 </article>
               </li>
             </ul>
-            <button class="carousel-button" type="button">
+            <button class="carousel-button right" type="button">
               <svg width="16" height="16">
                 <use href="./images/icons.svg#icon-Arrow"></use>
               </svg>
@@ -298,12 +296,22 @@
         <p class="modal-form-description">
           Залишіть заявку та наш спеціаліст зв'яжеться з Вами!
         </p>
-        <button class="button modal-button" type="button">
+        <form name="contact-form" autocomplete="off" novalidate>
+          <label for="name">Ім'я</label>
+          <input type="text" id="name" name="name" placeholder="Ім'я"/>
+
+          <label for="phone">Телефон</label>
+          <input type="tel" id="phone" name="phone" placeholder="Телефон"/>
+
+          <label for="email">Електронна пошта</label>
+          <input type="email" id="email" name="email" placeholder="Електронна пошта"/>
+        </form>
+        <button class="button modal-button" type="submit">
           Замовити дзвінок
         </button>
         <div class="modal-privacy">
           <p>Натискаючи на кнопку я погоджуюсь</p>
-          <p>з політикою конфіденційності</p>
+          <a href="#">з політикою конфіденційності</a>
         </div>
       </div>
     </div>

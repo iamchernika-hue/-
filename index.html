@@ -17,7 +17,9 @@
               <img src="./images/logo.svg" alt="логотип сучасної пекарні" />
             </a>
             <ul class="header-list">
-              <li><a class="link" href="#traditions-section">Наші традиції</a></li>
+              <li>
+                <a class="link" href="#traditions-section">Наші традиції</a>
+              </li>
               <li><a class="link" href="#chefs-section">Шеф-кухарі</a></li>
               <li><a class="link" href="#formats-section">Формати</a></li>
               <li><a class="link" href="#contacts-section">Контакти</a></li>
@@ -199,12 +201,54 @@
               <p class="contacts-form-disription">
                 Заповни форму, щоб ми звʼязались з тобою!
               </p>
+               <form name="contact-form" autocomplete="off" novalidate>
+          <div class="form-field">
+            <label class="form-label visually-hidden" for="name">Ім'я</label>
+            <input
+              class="form-input"
+              type="text"
+              id="name"
+              name="name"
+              placeholder="Ім'я"
+            />
+          </div>
+
+          <div class="form-field">
+            <label class="form-label visually-hidden" for="phone"
+              >Телефон</label
+            >
+            <input
+              class="form-input"
+              type="tel"
+              id="phone"
+              name="phone"
+              placeholder="Телефон"
+            />
+          </div>
+
+          <div class="form-field">
+            <label class="form-label visually-hidden" for="email"
+              >Електронна пошта</label
+            >
+            <input
+              class="form-input"
+              type="email"
+              id="email"
+              name="email"
+              placeholder="Електронна пошта"
+            />
+          </div>
+        </form>
               <button class="button contacts-button" type="button">
                 Замовити дзвінок
               </button>
               <div class="contacts-privacy">
-                <p>Натискаючи на кнопку я погоджуюсь з</p>
-                <p>політикою конфіденційності</p>
+                <p class="contacts-privacy-text">
+                  Натискаючи на кнопку я погоджуюсь
+                  <a class="contacts-privacy-link" href="#"
+                    >з політикою конфіденційності</a
+                  >
+                </p>
               </div>
             </div>
             <iframe
@@ -297,21 +341,53 @@
           Залишіть заявку та наш спеціаліст зв'яжеться з Вами!
         </p>
         <form name="contact-form" autocomplete="off" novalidate>
-          <label for="name">Ім'я</label>
-          <input type="text" id="name" name="name" placeholder="Ім'я"/>
+          <div class="form-field">
+            <label class="form-label visually-hidden" for="name">Ім'я</label>
+            <input
+              class="form-input"
+              type="text"
+              id="name"
+              name="name"
+              placeholder="Ім'я"
+            />
+          </div>
 
-          <label for="phone">Телефон</label>
-          <input type="tel" id="phone" name="phone" placeholder="Телефон"/>
+          <div class="form-field">
+            <label class="form-label visually-hidden" for="phone"
+              >Телефон</label
+            >
+            <input
+              class="form-input"
+              type="tel"
+              id="phone"
+              name="phone"
+              placeholder="Телефон"
+            />
+          </div>
 
-          <label for="email">Електронна пошта</label>
-          <input type="email" id="email" name="email" placeholder="Електронна пошта"/>
+          <div class="form-field">
+            <label class="form-label visually-hidden" for="email"
+              >Електронна пошта</label
+            >
+            <input
+              class="form-input"
+              type="email"
+              id="email"
+              name="email"
+              placeholder="Електронна пошта"
+            />
+          </div>
         </form>
         <button class="button modal-button" type="submit">
           Замовити дзвінок
         </button>
         <div class="modal-privacy">
-          <p>Натискаючи на кнопку я погоджуюсь</p>
-          <a href="#">з політикою конфіденційності</a>
+          <p class="modal-privacy-text">
+            Натискаючи на кнопку я погоджуюсь
+            <a class="modal-privacy-link" href="#"
+              >з політикою конфіденційності</a
+            >
+          </p>
         </div>
       </div>
     </div>

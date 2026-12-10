@@ -201,7 +201,7 @@
               <p class="contacts-form-disription">
                 Заповни форму, щоб ми звʼязались з тобою!
               </p>
-               <form name="contact-form" autocomplete="off" novalidate>
+               <form name="contact-form" autocomplete="off">
           <div class="form-field">
             <label class="form-label visually-hidden" for="name">Ім'я</label>
             <input
@@ -210,6 +210,7 @@
               id="name"
               name="name"
               placeholder="Ім'я"
+              required
             />
           </div>
 
@@ -223,6 +224,7 @@
               id="phone"
               name="phone"
               placeholder="Телефон"
+              required
             />
           </div>
 
@@ -236,12 +238,13 @@
               id="email"
               name="email"
               placeholder="Електронна пошта"
+              required
             />
           </div>
-        </form>
-              <button class="button contacts-button" type="button">
+          <button class="button contacts-button" type="button">
                 Замовити дзвінок
               </button>
+        </form>
               <div class="contacts-privacy">
                 <p class="contacts-privacy-text">
                   Натискаючи на кнопку я погоджуюсь
@@ -340,7 +343,7 @@
         <p class="modal-form-description">
           Залишіть заявку та наш спеціаліст зв'яжеться з Вами!
         </p>
-        <form name="contact-form" autocomplete="off" novalidate>
+        <form name="contact-form" autocomplete="on">
           <div class="form-field">
             <label class="form-label visually-hidden" for="name">Ім'я</label>
             <input
@@ -349,6 +352,9 @@
               id="name"
               name="name"
               placeholder="Ім'я"
+              minlength="2"
+              maxlength="20"
+              required
             />
           </div>
 
@@ -362,6 +368,7 @@
               id="phone"
               name="phone"
               placeholder="Телефон"
+              required
             />
           </div>
 
@@ -375,12 +382,13 @@
               id="email"
               name="email"
               placeholder="Електронна пошта"
+              required
             />
           </div>
-        </form>
-        <button class="button modal-button" type="submit">
+          <button class="button modal-button" type="submit">
           Замовити дзвінок
         </button>
+        </form>
         <div class="modal-privacy">
           <p class="modal-privacy-text">
             Натискаючи на кнопку я погоджуюсь

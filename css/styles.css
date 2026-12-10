@@ -424,6 +424,7 @@ overflow:hidden;
 .contacts-title {
     text-align: left;
     margin-bottom: 16px;
+    width: 620px;
 }
 
 .contacts-form-disription{

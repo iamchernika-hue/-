@@ -241,7 +241,7 @@
               required
             />
           </div>
-          <button class="button contacts-button" type="button">
+          <button class="button contacts-button" type="submit">
                 Замовити дзвінок
               </button>
         </form>
@@ -345,12 +345,12 @@
         </p>
         <form name="contact-form" autocomplete="on">
           <div class="form-field">
-            <label class="form-label visually-hidden" for="name">Ім'я</label>
+            <label class="form-label visually-hidden" for="name-contact">Ім'я</label>
             <input
               class="form-input"
               type="text"
-              id="name"
-              name="name"
+              id="name-contact"
+              name="name-contact"
               placeholder="Ім'я"
               minlength="2"
               maxlength="20"
@@ -359,35 +359,50 @@
           </div>
 
           <div class="form-field">
-            <label class="form-label visually-hidden" for="phone"
+            <label class="form-label visually-hidden" for="phone-contact"
               >Телефон</label
             >
             <input
               class="form-input"
               type="tel"
-              id="phone"
-              name="phone"
+              id="phone-contact"
+              name="phone-contact"
               placeholder="Телефон"
+              pattern="^\+[0-9]{12}"
               required
             />
           </div>
 
           <div class="form-field">
-            <label class="form-label visually-hidden" for="email"
+            <label class="form-label visually-hidden" for="email-contact"
               >Електронна пошта</label
             >
             <input
               class="form-input"
               type="email"
-              id="email"
-              name="email"
+              id="email-contact"
+              name="email-contact"
               placeholder="Електронна пошта"
               required
             />
           </div>
+
+          <!-- <div class="checkbox">
+            <input 
+            class="checkbox-input"
+            type="checkbox"
+            id="terms-conditions"
+            name="terms-conditions"
+            />
+            <label class="checkbox-label" for="terms-conditions">
+              Я точно поголжуюсь з політикою конфіденційності
+            </label>
+          </div> -->
+
           <button class="button modal-button" type="submit">
           Замовити дзвінок
         </button>
+
         </form>
         <div class="modal-privacy">
           <p class="modal-privacy-text">

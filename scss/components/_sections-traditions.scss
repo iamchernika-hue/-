@@ -1,0 +1,53 @@
+.traditions-section {
+    padding-top: 96px;
+    padding-bottom: 42px;
+}
+
+.traditions-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.traditions-content {
+    max-width: 710px;
+}
+
+.traditions-title {
+    margin-bottom: 42px;
+}
+
+.traditions-list {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.traditions-item {
+    color: var(--color-primary-white);
+    font-weight: 300;
+    font-size: 20px;
+}
+
+.sections-text {
+    color: var(--color-primary-dark);
+    margin-bottom: 42px;
+}
+
+.sections-text .accent {
+    color: var(--color-brand);
+    font-weight: 600;
+}
+
+.sections-text .accent-uppercase {
+    text-transform: uppercase;
+}
+
+.sections-text-limited {
+    max-width: 340px;
+    margin-bottom: 52px;
+}
+
+.traditionals-imeges {
+    border-radius: 400px 400px 0px 0px;
+}

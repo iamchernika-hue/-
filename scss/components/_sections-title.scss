@@ -1,0 +1,14 @@
+.sections-title {
+    font-size: 64px;
+    font-weight: 900;
+    line-height: 1.3;
+    color: var(--color-primary-dark);
+}
+
+.sections-title.centered {
+    text-align: center;
+}
+
+.sections-title .accent {
+    color: var(--color-brand-dark);
+}

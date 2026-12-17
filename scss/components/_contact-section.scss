@@ -1,0 +1,58 @@
+.contacts-section {
+    padding-bottom: 96px;
+}
+
+.contacts-container {
+    display: flex;
+    gap: 32px;
+}
+
+.contacts-title {
+    text-align: left;
+    margin-bottom: 16px;
+    width: 620px;
+}
+
+.contacts-form-disription {
+    text-align: left;
+    color: var(--color-brand-dark);
+}
+
+.contact-map {
+    flex-shrink: 0;
+    border: none;
+    border-radius: 16px;
+}
+
+.contacts-button {
+    display: block;
+    margin: 0 auto;
+    margin-bottom: 16px;
+}
+
+.contacts-button:focus {
+    color: var(--color-brand);
+    background-color: var(--color-primary-white);
+    border: 2px solid var(--color-brand);
+}
+
+.contacts-privacy {
+    text-align: center;
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 3;
+}
+
+.contacts-privacy-text {
+    max-width: 220px;
+    text-align: center;
+    margin: 0 auto;
+    font-size: 12px;
+    line-height: 1.5;
+    font-weight: 500;
+}
+
+.contacts-privacy-link {
+    color: var(--color-primary-dark);
+    text-underline-offset: 2px;
+}

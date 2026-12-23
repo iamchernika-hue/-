@@ -1,0 +1,19 @@
+
+.chef {
+    display: flex;
+    gap: 30px;
+}
+
+
+.chef-title {
+    margin-bottom: 16px;
+    font-size: 40px;
+    font-weight: 600;
+}
+
+.chefs-list {
+    display: flex;
+    gap: 40px 30px;
+    flex-wrap: wrap;
+}
+

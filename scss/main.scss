@@ -5,14 +5,17 @@
 
 @import './components/buttons.scss' ;
 @import './components/links.scss' ;
-@import './components/header.scss' ;
-@import './components/hero-section.scss' ;
-@import './components/advantages-section.scss' ;
-@import './components/sections-title.scss' ;
-@import './components/sections-traditions.scss';
-@import './components/chefs-section.scss';
-@import './components/format-section.scss';
-@import './components/contact-section';
-@import './components/footer';
-@import './components/modal';
-@import './components/form';
+@import './layouts/header.scss' ;
+@import './layouts/hero-section.scss' ;
+@import './layouts/advantages-section.scss' ;
+@import './layouts/sections-title.scss' ;
+@import './layouts/sections-traditions.scss';
+@import './layouts/chefs-section.scss';
+@import './components/chef_card';
+@import './layouts/format-section.scss';
+@import './components/format-card';
+@import './components/carousel-button';
+@import './layouts/contact-section';
+@import './layouts/footer';
+@import './layouts/modal';
+@import './layouts/form';
